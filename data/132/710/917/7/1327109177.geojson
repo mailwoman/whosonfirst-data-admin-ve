@@ -26,6 +26,12 @@
     "lbl:bbox":"-63.14079,10.62696,-63.10079,10.66696",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8540012317435: \"fb8579d3-fd24-44ea-8e28-6c769f3647fc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3796231
+        "gn:id":3796231,
+        "ovtr:id":"fb8579d3-fd24-44ea-8e28-6c769f3647fc"
     },
     "wof:country":"VE",
     "wof:geomhash":"5743188e1c12e098f51c0d9bca8f7401",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327109177,
-    "wof:lastmodified":1566644351,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mauraquito",
     "wof:parent_id":421193365,
     "wof:placetype":"locality",

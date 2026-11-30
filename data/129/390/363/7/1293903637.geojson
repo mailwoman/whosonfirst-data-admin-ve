@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.19528,10.17024,-68.15528,10.21024",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8886404505602: \"d8a06c8c-65a2-4546-8fc4-af1ac3b99c25\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3636862
+        "gn:id":3636862,
+        "ovtr:id":"d8a06c8c-65a2-4546-8fc4-af1ac3b99c25"
     },
     "wof:country":"VE",
     "wof:geomhash":"28ac524adca81d079ea5cd7b893d8106",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293903637,
-    "wof:lastmodified":1566644786,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Paradena",
     "wof:parent_id":421172279,
     "wof:placetype":"locality",

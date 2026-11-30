@@ -13,6 +13,13 @@
     "lbl:bbox":"-71.40841,8.484004,-71.36841,8.524004",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3637624: \"Lagunillas\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3637624"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -71,6 +78,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":3637624,
         "gp:id":395303,
         "qs_pg:id":1054230,
         "wd:id":"Q549002"
@@ -88,7 +96,7 @@
         }
     ],
     "wof:id":421185895,
-    "wof:lastmodified":1690915122,
+    "wof:lastmodified":1796066469,
     "wof:name":"Lagunillas",
     "wof:parent_id":1108694437,
     "wof:placetype":"locality",

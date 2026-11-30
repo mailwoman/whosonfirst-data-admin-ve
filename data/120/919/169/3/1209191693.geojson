@@ -26,6 +26,12 @@
     "lbl:bbox":"-70.00374,11.20872,-69.96374,11.24872",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8975899626911: \"3e27d728-dfca-492b-922e-506dc28d11d6\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3766123
+        "gn:id":3766123,
+        "ovtr:id":"3e27d728-dfca-492b-922e-506dc28d11d6"
     },
     "wof:country":"VE",
     "wof:geomhash":"ddb9fb02d8e368e1cdb9018f3545ee98",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209191693,
-    "wof:lastmodified":1566645539,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Jobito",
     "wof:parent_id":85632317,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-64.06845,10.01973,-64.02845,10.05973",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8176655426232: \"a9e3408f-c505-4766-aed2-649ba2d7c6ac\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3629267
+        "gn:id":3629267,
+        "ovtr:id":"a9e3408f-c505-4766-aed2-649ba2d7c6ac"
     },
     "wof:country":"VE",
     "wof:geomhash":"0b22ad228cf78b627d31934c540f6bc1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259446723,
-    "wof:lastmodified":1566646811,
+    "wof:lastmodified":1796066469,
     "wof:name":"Rangeleno",
     "wof:parent_id":1108694155,
     "wof:placetype":"locality",

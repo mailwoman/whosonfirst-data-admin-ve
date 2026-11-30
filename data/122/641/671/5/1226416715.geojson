@@ -26,6 +26,12 @@
     "lbl:bbox":"-72.34115,8.00769,-72.30115,8.04769",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8896914084082: \"2f399801-f6e2-4831-b740-20631131cca0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3757313
+        "gn:id":3757313,
+        "ovtr:id":"2f399801-f6e2-4831-b740-20631131cca0"
     },
     "wof:country":"VE",
     "wof:geomhash":"e1f1c7315bd8ebe1b4ad3eaae8fb0aaa",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226416715,
-    "wof:lastmodified":1566647068,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quebrada Grande",
     "wof:parent_id":421189269,
     "wof:placetype":"locality",

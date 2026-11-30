@@ -26,6 +26,12 @@
     "lbl:bbox":"-72.17722,7.7921,-72.13722,7.8321",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8311272117149: \"2fdb7cf1-4dee-4b55-93a5-4dcd7ba3a8e9\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3759276
+        "gn:id":3759276,
+        "ovtr:id":"2fdb7cf1-4dee-4b55-93a5-4dcd7ba3a8e9"
     },
     "wof:country":"VE",
     "wof:geomhash":"35c3946445f6f34ad0e4dff0958b2f5e",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1360249363,
-    "wof:lastmodified":1566646022,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cuaja Piedra",
     "wof:parent_id":421196939,
     "wof:placetype":"locality",

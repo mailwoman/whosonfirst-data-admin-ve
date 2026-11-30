@@ -26,6 +26,12 @@
     "lbl:bbox":"-64.46777,8.02807,-64.42777,8.06807",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8397286960535: \"93b7bab7-0a13-4b2e-9d8d-c71737d0410e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3627470
+        "gn:id":3627470,
+        "ovtr:id":"93b7bab7-0a13-4b2e-9d8d-c71737d0410e"
     },
     "wof:country":"VE",
     "wof:geomhash":"5c6fc7bdb876c29b591f374149d00224",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1243265921,
-    "wof:lastmodified":1566646613,
+    "wof:lastmodified":1796066469,
     "wof:name":"Santa Cruz de Orinoco",
     "wof:parent_id":1108694301,
     "wof:placetype":"locality",

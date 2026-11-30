@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.55,7.60222,-67.51,7.64222",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8660853153928: \"70769261-2503-48b2-a74e-92a5a3426ee4\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3805093
+        "gn:id":3805093,
+        "ovtr:id":"70769261-2503-48b2-a74e-92a5a3426ee4"
     },
     "wof:country":"VE",
     "wof:geomhash":"89ac6b1881d99599e92192cda53d00ee",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225851279,
-    "wof:lastmodified":1566647147,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Mangas Castilleras",
     "wof:parent_id":421171649,
     "wof:placetype":"locality",

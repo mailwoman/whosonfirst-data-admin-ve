@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.75333,9.91333,-67.71333,9.95333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8262480426149: \"2197ef84-7c07-4a0d-a01e-898a69671534\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3640185
+        "gn:id":3640185,
+        "ovtr:id":"2197ef84-7c07-4a0d-a01e-898a69671534"
     },
     "wof:country":"VE",
     "wof:geomhash":"512096254e774f4a969be22835718fd4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326950205,
-    "wof:lastmodified":1566644201,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guaniquero",
     "wof:parent_id":421189075,
     "wof:placetype":"locality",

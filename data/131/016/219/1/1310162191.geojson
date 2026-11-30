@@ -26,6 +26,12 @@
     "lbl:bbox":"-70.65455,9.00779,-70.61455,9.04779",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8202180726017: \"e598d0af-de7e-47ee-a085-1702326c4fde\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3640898
+        "gn:id":3640898,
+        "ovtr:id":"e598d0af-de7e-47ee-a085-1702326c4fde"
     },
     "wof:country":"VE",
     "wof:geomhash":"543c31091cbfe8e10fc1fce8f685c732",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310162191,
-    "wof:lastmodified":1566645935,
+    "wof:lastmodified":1796066469,
     "wof:name":"Estibuco",
     "wof:parent_id":421172605,
     "wof:placetype":"locality",

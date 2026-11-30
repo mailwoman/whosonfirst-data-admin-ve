@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.82337,9.83116,-67.78337,9.87116",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8817388549219: \"83bbac84-a5e3-489a-b851-41e9a345e79c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3626313
+        "gn:id":3626313,
+        "ovtr:id":"83bbac84-a5e3-489a-b851-41e9a345e79c"
     },
     "wof:country":"VE",
     "wof:geomhash":"23a054ac8492842df931278ae33f9939",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1327413183,
-    "wof:lastmodified":1566644249,
+    "wof:lastmodified":1796066469,
     "wof:name":"Terron Colorado",
     "wof:parent_id":1108694319,
     "wof:placetype":"locality",

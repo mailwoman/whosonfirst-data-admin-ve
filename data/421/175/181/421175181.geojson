@@ -13,6 +13,13 @@
     "lbl:bbox":"-71.53556,10.68639,-71.49556,10.72639",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3649417: \"Los Puertos de Altagracia\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3649417"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -66,7 +73,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3643473,
+        "gn:id":3649417,
         "gp:id":26806899,
         "qs_pg:id":355842,
         "wd:id":"Q10319806"
@@ -84,7 +91,7 @@
         }
     ],
     "wof:id":421175181,
-    "wof:lastmodified":1566646267,
+    "wof:lastmodified":1796066469,
     "wof:name":"Los Puertos de Altagracia",
     "wof:parent_id":1108694193,
     "wof:placetype":"locality",

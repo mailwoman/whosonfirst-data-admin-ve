@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.45187,7.895,-68.41187,7.935",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8071512748977: \"b9380ae6-e3f4-4674-9a16-9e8a9f998f9c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3805082
+        "gn:id":3805082,
+        "ovtr:id":"b9380ae6-e3f4-4674-9a16-9e8a9f998f9c"
     },
     "wof:country":"VE",
     "wof:geomhash":"63cd85cf62e7477b195ba8420c1859d5",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1326736703,
-    "wof:lastmodified":1566644157,
+    "wof:lastmodified":1796066469,
     "wof:name":"Madrevieja",
     "wof:parent_id":421171651,
     "wof:placetype":"locality",

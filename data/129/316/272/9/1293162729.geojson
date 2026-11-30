@@ -26,6 +26,12 @@
     "lbl:bbox":"-64.0722,10.15829,-64.0322,10.19829",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8147089912493: \"c8e303bc-0a69-4ecc-b68b-7ea79719fe42\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3796619
+        "gn:id":3796619,
+        "ovtr:id":"c8e303bc-0a69-4ecc-b68b-7ea79719fe42"
     },
     "wof:country":"VE",
     "wof:geomhash":"a758f52ddf09760279ce56a6917eb433",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293162729,
-    "wof:lastmodified":1566644949,
+    "wof:lastmodified":1796066469,
     "wof:name":"Ri del Medio",
     "wof:parent_id":1108694311,
     "wof:placetype":"locality",

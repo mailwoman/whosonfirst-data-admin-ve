@@ -26,6 +26,12 @@
     "lbl:bbox":"-66.25449,10.38991,-66.21449,10.42991",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8204416669584: \"94db5e27-011c-4719-a0ea-1ebcec32571b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3803883
+        "gn:id":3803883,
+        "ovtr:id":"94db5e27-011c-4719-a0ea-1ebcec32571b"
     },
     "wof:country":"VE",
     "wof:geomhash":"e87d094f9bd5648423c235dcff38de5a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293661825,
-    "wof:lastmodified":1566644864,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Marturetera",
     "wof:parent_id":421166897,
     "wof:placetype":"locality",

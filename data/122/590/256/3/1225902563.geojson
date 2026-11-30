@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.80013,10.52796,-68.76013,10.56796",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8000732555840: \"023a39df-d3d0-4b52-a0e7-13dba6e9edce\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3633590
+        "gn:id":3633590,
+        "ovtr:id":"023a39df-d3d0-4b52-a0e7-13dba6e9edce"
     },
     "wof:country":"VE",
     "wof:geomhash":"bad833746b4ee99038966852205714f1",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1225902563,
-    "wof:lastmodified":1566647001,
+    "wof:lastmodified":1796066469,
     "wof:name":"Los Ureros",
     "wof:parent_id":1108694125,
     "wof:placetype":"locality",

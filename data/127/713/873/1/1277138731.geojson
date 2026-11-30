@@ -26,6 +26,12 @@
     "lbl:bbox":"-63.48232,10.46549,-63.44232,10.50549",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8069804576005: \"b8540378-b257-45c6-97eb-7cb3eb0cf3ad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -53,7 +59,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3795698
+        "gn:id":3795698,
+        "ovtr:id":"b8540378-b257-45c6-97eb-7cb3eb0cf3ad"
     },
     "wof:country":"VE",
     "wof:geomhash":"b854b2158d5f457cd7f780ae3f930d8e",
@@ -67,7 +74,7 @@
         }
     ],
     "wof:id":1277138731,
-    "wof:lastmodified":1566645150,
+    "wof:lastmodified":1796066469,
     "wof:name":"Agua Caliente",
     "wof:parent_id":1108694383,
     "wof:placetype":"locality",

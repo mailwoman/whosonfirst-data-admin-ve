@@ -26,6 +26,12 @@
     "lbl:bbox":"-69.70974,8.38903,-69.66974,8.42903",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8336220990438: \"804dbba0-9c0a-4e37-aac8-c72df0ee83dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3632833
+        "gn:id":3632833,
+        "ovtr:id":"804dbba0-9c0a-4e37-aac8-c72df0ee83dc"
     },
     "wof:country":"VE",
     "wof:geomhash":"0df9163ccaa7e4002ca67f2de4666ea4",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1343354275,
-    "wof:lastmodified":1566644573,
+    "wof:lastmodified":1796066469,
     "wof:name":"Masparrito Arriba",
     "wof:parent_id":1108694375,
     "wof:placetype":"locality",

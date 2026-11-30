@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.04547,6.77607,-67.00547,6.81607",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8445391341632: \"442ff8ed-0899-46d0-b071-bd6678b0e4dc\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3766189
+        "gn:id":3766189,
+        "ovtr:id":"442ff8ed-0899-46d0-b071-bd6678b0e4dc"
     },
     "wof:country":"VE",
     "wof:geomhash":"ac6fb2f7d3ae8169356fb17ed5538897",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209737013,
-    "wof:lastmodified":1566645525,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boca de Suapure",
     "wof:parent_id":421196979,
     "wof:placetype":"locality",

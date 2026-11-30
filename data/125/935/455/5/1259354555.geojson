@@ -26,6 +26,12 @@
     "lbl:bbox":"-63.51896,10.21822,-63.47896,10.25822",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8740485053804: \"995d3de3-5361-4f80-99f8-e1c92b7463d0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3644795
+        "gn:id":3644795,
+        "ovtr:id":"995d3de3-5361-4f80-99f8-e1c92b7463d0"
     },
     "wof:country":"VE",
     "wof:geomhash":"3895ad93867ae11691b6be1ce75afc62",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1259354555,
-    "wof:lastmodified":1566646756,
+    "wof:lastmodified":1796066469,
     "wof:name":"Culantrillal",
     "wof:parent_id":421186265,
     "wof:placetype":"locality",

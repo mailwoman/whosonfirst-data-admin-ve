@@ -26,6 +26,12 @@
     "lbl:bbox":"-70.52846,8.77857,-70.48846,8.81857",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8595961589196: \"073ff113-2122-4d5f-8b6f-ed439194bb68\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -62,7 +68,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3643811
+        "gn:id":3643811,
+        "ovtr:id":"073ff113-2122-4d5f-8b6f-ed439194bb68"
     },
     "wof:country":"VE",
     "wof:geomhash":"41f0764586ec7015ccfb040301600448",
@@ -76,7 +83,7 @@
         }
     ],
     "wof:id":1226535065,
-    "wof:lastmodified":1566647120,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Castillo",
     "wof:parent_id":421194991,
     "wof:placetype":"locality",

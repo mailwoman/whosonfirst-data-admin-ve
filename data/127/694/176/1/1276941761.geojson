@@ -26,6 +26,12 @@
     "lbl:bbox":"-71.69052,7.66834,-71.65052,7.70834",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8750154788292: \"e0433408-fa68-462a-b71b-01bd62dd6ad0\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3795007
+        "gn:id":3795007,
+        "ovtr:id":"e0433408-fa68-462a-b71b-01bd62dd6ad0"
     },
     "wof:country":"VE",
     "wof:geomhash":"5313fbd66950d6778d483d797a659c05",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276941761,
-    "wof:lastmodified":1566645120,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cano Londo",
     "wof:parent_id":1108694257,
     "wof:placetype":"locality",

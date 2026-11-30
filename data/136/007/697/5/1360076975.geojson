@@ -27,6 +27,12 @@
     "lbl:bbox":"-61.90333,8.01333,-61.86333,8.05333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8747428560549: \"6f94c79b-b299-4040-88a7-b28932e3784d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3642292
+        "gn:id":3642292,
+        "ovtr:id":"6f94c79b-b299-4040-88a7-b28932e3784d"
     },
     "wof:country":"VE",
     "wof:geomhash":"8a3d1ddba57e3e5fa7c85050a2037c8c",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1360076975,
-    "wof:lastmodified":1566646044,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Palmer",
     "wof:parent_id":1108694325,
     "wof:placetype":"locality",

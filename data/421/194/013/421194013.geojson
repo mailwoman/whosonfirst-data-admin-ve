@@ -16,6 +16,13 @@
     "lbl:bbox":"-67.49319,10.21262,-67.45319,10.25262",
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3625829: \"Turmero\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3625829"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":6.0,
@@ -193,7 +200,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3806880,
+        "gn:id":3625829,
         "gp:id":395277,
         "qs_pg:id":887622,
         "wd:id":"Q997084",
@@ -216,7 +223,7 @@
         }
     ],
     "wof:id":421194013,
-    "wof:lastmodified":1690915033,
+    "wof:lastmodified":1796066469,
     "wof:name":"Turmero",
     "wof:parent_id":421186263,
     "wof:placetype":"locality",

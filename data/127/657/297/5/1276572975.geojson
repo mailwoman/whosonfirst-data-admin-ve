@@ -26,6 +26,12 @@
     "lbl:bbox":"-61.64333,4.53333,-61.60333,4.57333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8140067170790: \"9bf0f837-f6e7-4b51-a5ae-c906ab12712c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3807253
+        "gn:id":3807253,
+        "ovtr:id":"9bf0f837-f6e7-4b51-a5ae-c906ab12712c"
     },
     "wof:country":"VE",
     "wof:geomhash":"8f9316b243240839bc2e187172bd38c8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276572975,
-    "wof:lastmodified":1566645146,
+    "wof:lastmodified":1796066469,
     "wof:name":"Buen Vista",
     "wof:parent_id":421202369,
     "wof:placetype":"locality",

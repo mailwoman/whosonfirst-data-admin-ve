@@ -26,6 +26,12 @@
     "lbl:bbox":"-69.35001,9.51283,-69.31001,9.55283",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8856999797866: \"03aaa15a-6af3-4373-8be0-46ed4be42543\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -74,7 +80,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3746670
+        "gn:id":3746670,
+        "ovtr:id":"03aaa15a-6af3-4373-8be0-46ed4be42543"
     },
     "wof:country":"VE",
     "wof:geomhash":"e067053dd0219708f23f2cd1a3e2df91",
@@ -88,7 +95,7 @@
         }
     ],
     "wof:id":1309981407,
-    "wof:lastmodified":1566646116,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Mesa",
     "wof:parent_id":1108694093,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-70.6863,9.09773,-70.6463,9.13773",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8723719270843: \"2e20d138-5542-43eb-8ff9-291bc8a66334\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3632291
+        "gn:id":3632291,
+        "ovtr:id":"2e20d138-5542-43eb-8ff9-291bc8a66334"
     },
     "wof:country":"VE",
     "wof:geomhash":"47d39ba714cf0ba8bb047023a72d6444",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1326588365,
-    "wof:lastmodified":1566644180,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mesa de Los Morenos",
     "wof:parent_id":421172605,
     "wof:placetype":"locality",

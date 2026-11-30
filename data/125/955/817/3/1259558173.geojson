@@ -26,6 +26,12 @@
     "lbl:bbox":"-62.76947,10.68592,-62.72947,10.72592",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8148525626956: \"f624a8b4-bb7c-4cbb-96f0-0832f274897f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3796138
+        "gn:id":3796138,
+        "ovtr:id":"f624a8b4-bb7c-4cbb-96f0-0832f274897f"
     },
     "wof:country":"VE",
     "wof:geomhash":"5d9cd6acf2d3757662c911d4036f241d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259558173,
-    "wof:lastmodified":1566646678,
+    "wof:lastmodified":1796066469,
     "wof:name":"Macanillal",
     "wof:parent_id":421193365,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-66.23435,10.17829,-66.19435,10.21829",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8641520839492: \"bb519ee5-3c6d-4ef0-bf26-9dcb57d5a029\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3742563
+        "gn:id":3742563,
+        "ovtr:id":"bb519ee5-3c6d-4ef0-bf26-9dcb57d5a029"
     },
     "wof:country":"VE",
     "wof:geomhash":"f95f850fbb41d300f474583b1c24405d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276732213,
-    "wof:lastmodified":1566645076,
+    "wof:lastmodified":1796066469,
     "wof:name":"Las Sabillas",
     "wof:parent_id":421166897,
     "wof:placetype":"locality",

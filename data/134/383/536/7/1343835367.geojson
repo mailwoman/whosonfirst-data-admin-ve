@@ -26,6 +26,12 @@
     "lbl:bbox":"-69.29256,11.49305,-69.25256,11.53305",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8506185140497: \"94817e3f-5ecb-40e4-8215-f8351c47b404\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3645566
+        "gn:id":3645566,
+        "ovtr:id":"94817e3f-5ecb-40e4-8215-f8351c47b404"
     },
     "wof:country":"VE",
     "wof:geomhash":"bfe96364163a94c2e3ab633e4f64fa68",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1343835367,
-    "wof:lastmodified":1566644493,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cienega Lejos",
     "wof:parent_id":421193517,
     "wof:placetype":"locality",

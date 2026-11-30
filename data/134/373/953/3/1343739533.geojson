@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.99163,10.94964,-68.95163,10.98964",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8787538192011: \"c9c71672-4c55-4ba4-bfab-8082a2736b3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3638443
+        "gn:id":3638443,
+        "ovtr:id":"c9c71672-4c55-4ba4-bfab-8082a2736b3b"
     },
     "wof:country":"VE",
     "wof:geomhash":"13be201f4d1f9a31e22b92340e769133",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1343739533,
-    "wof:lastmodified":1566644651,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Cienega",
     "wof:parent_id":1108694215,
     "wof:placetype":"locality",

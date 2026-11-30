@@ -26,6 +26,12 @@
     "lbl:bbox":"-61.11504,6.73317,-61.07504,6.77317",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8028994527348: \"dcdb39a0-5a2c-416a-984e-68786e73d713\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3809372
+        "gn:id":3809372,
+        "ovtr:id":"dcdb39a0-5a2c-416a-984e-68786e73d713"
     },
     "wof:country":"VE",
     "wof:geomhash":"36fe6d0b13de13c3ea7b837b3883945a",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259971519,
-    "wof:lastmodified":1566646667,
+    "wof:lastmodified":1796066469,
     "wof:name":"San Martin de Turumban",
     "wof:parent_id":421198671,
     "wof:placetype":"locality",

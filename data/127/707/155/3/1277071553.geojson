@@ -26,6 +26,12 @@
     "lbl:bbox":"-63.31056,7.39667,-63.27056,7.43667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8890960600817: \"81840e10-7119-4d1f-9254-1e8dd894f88d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3809788
+        "gn:id":3809788,
+        "ovtr:id":"81840e10-7119-4d1f-9254-1e8dd894f88d"
     },
     "wof:country":"VE",
     "wof:geomhash":"9d508a8fb50f4a7cf30dbb7d558b0db6",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277071553,
-    "wof:lastmodified":1566645022,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Vesuvio",
     "wof:parent_id":421196981,
     "wof:placetype":"locality",

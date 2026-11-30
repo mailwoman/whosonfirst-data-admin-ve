@@ -26,6 +26,12 @@
     "lbl:bbox":"-66.42522,9.48976,-66.38522,9.52976",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8271647247441: \"ae37ec43-60c5-4bda-99cc-9dec5c191074\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3634758
+        "gn:id":3634758,
+        "ovtr:id":"ae37ec43-60c5-4bda-99cc-9dec5c191074"
     },
     "wof:country":"VE",
     "wof:geomhash":"089f5f4cf1c0b27e8657c374a1bcd468",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1360161187,
-    "wof:lastmodified":1566646071,
+    "wof:lastmodified":1796066469,
     "wof:name":"Libertad de Orituco",
     "wof:parent_id":1108694303,
     "wof:placetype":"locality",

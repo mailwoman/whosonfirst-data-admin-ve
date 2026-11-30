@@ -26,6 +26,12 @@
     "lbl:bbox":"-68.63749,9.71226,-68.59749,9.75226",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8674639864465: \"5cf5ab63-1866-4ee0-8281-830a94b78743\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3799327
+        "gn:id":3799327,
+        "ovtr:id":"5cf5ab63-1866-4ee0-8281-830a94b78743"
     },
     "wof:country":"VE",
     "wof:geomhash":"2eb1109a95f92982addc0ac9dfb364ab",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310596261,
-    "wof:lastmodified":1566645977,
+    "wof:lastmodified":1796066469,
     "wof:name":"Maraquita",
     "wof:parent_id":421200093,
     "wof:placetype":"locality",

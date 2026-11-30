@@ -26,6 +26,12 @@
     "lbl:bbox":"-63.44222,10.53246,-63.40222,10.57246",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8792396396264: \"0c35c666-b76e-4aab-b8bf-720cfe9fe620\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3796233
+        "gn:id":3796233,
+        "ovtr:id":"0c35c666-b76e-4aab-b8bf-720cfe9fe620"
     },
     "wof:country":"VE",
     "wof:geomhash":"329598a5ab05eb0538c7e4cf5900bf61",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1344131447,
-    "wof:lastmodified":1566644444,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Mayal",
     "wof:parent_id":1108694075,
     "wof:placetype":"locality",

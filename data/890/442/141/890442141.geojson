@@ -16,6 +16,12 @@
     "lbl:bbox":"-64.1975,10.44354,-64.1575,10.48354",
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=890442141 name=Upata language=eng privateuse=variant: \"Upata is a different city, in Bol\u00edvar state about 350 km south-east of Cuman\u00e1.\"",
+            "property":"name:eng_x_variant"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":6.0,
@@ -66,9 +72,6 @@
     ],
     "name:eng_x_preferred":[
         "Cuman\u00e1"
-    ],
-    "name:eng_x_variant":[
-        "Upata"
     ],
     "name:epo_x_preferred":[
         "Cuman\u00e1"
@@ -336,7 +339,7 @@
         }
     ],
     "wof:id":890442141,
-    "wof:lastmodified":1690915138,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cuman\u00e1",
     "wof:parent_id":1108694443,
     "wof:placetype":"locality",

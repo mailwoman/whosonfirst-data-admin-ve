@@ -26,6 +26,12 @@
     "lbl:bbox":"-66.25279,9.72346,-66.21279,9.76346",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8469587306649: \"21b1db8c-eb06-4333-a64b-ff49e7528bad\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3638266
+        "gn:id":3638266,
+        "ovtr:id":"21b1db8c-eb06-4333-a64b-ff49e7528bad"
     },
     "wof:country":"VE",
     "wof:geomhash":"f65e9c0a2ae8ecaa5b012fcc0b3fe6a0",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310391971,
-    "wof:lastmodified":1566645910,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Cruz del Guataparo",
     "wof:parent_id":1108694303,
     "wof:placetype":"locality",

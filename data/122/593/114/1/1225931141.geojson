@@ -26,6 +26,12 @@
     "lbl:bbox":"-70.09134,11.80406,-70.05134,11.84406",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8644470286438: \"60cdf4b8-8edc-420b-883c-ebe4a0b4520d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3640417
+        "gn:id":3640417,
+        "ovtr:id":"60cdf4b8-8edc-420b-883c-ebe4a0b4520d"
     },
     "wof:country":"VE",
     "wof:geomhash":"f818ecd3141ecc64412c73fc20366269",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1225931141,
-    "wof:lastmodified":1566646840,
+    "wof:lastmodified":1796066469,
     "wof:name":"Guacujua",
     "wof:parent_id":421180891,
     "wof:placetype":"locality",

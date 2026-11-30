@@ -26,6 +26,12 @@
     "lbl:bbox":"-62.76115,7.9671,-62.72115,8.0071",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8487556191944: \"b461f72a-e314-4832-8b45-c7b200517f78\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3641202
+        "gn:id":3641202,
+        "ovtr:id":"b461f72a-e314-4832-8b45-c7b200517f78"
     },
     "wof:country":"VE",
     "wof:geomhash":"9d08cb16c1a24ee3e3153e5bd9f71353",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1259976623,
-    "wof:lastmodified":1566646669,
+    "wof:lastmodified":1796066469,
     "wof:name":"El Trigal",
     "wof:parent_id":421197623,
     "wof:placetype":"locality",

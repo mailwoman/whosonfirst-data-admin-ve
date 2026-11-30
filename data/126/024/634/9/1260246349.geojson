@@ -26,6 +26,12 @@
     "lbl:bbox":"-72.344,7.62,-72.304,7.66",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8510607050063: \"07714a53-b1e5-4309-8ade-f8310554ffcd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,7 +48,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3649428
+        "gn:id":3649428,
+        "ovtr:id":"07714a53-b1e5-4309-8ade-f8310554ffcd"
     },
     "wof:country":"VE",
     "wof:geomhash":"44431515ee30e0637230a64cadbdf60d",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1260246349,
-    "wof:lastmodified":1566645673,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Alquitrana",
     "wof:parent_id":421203511,
     "wof:placetype":"locality",

@@ -13,6 +13,13 @@
     "lbl:bbox":"-71.029277,8.599079,-70.989277,8.639079",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3626595: \"Tabay\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3626595"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -68,6 +75,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":3626595,
         "gp:id":468675,
         "qs_pg:id":1077574,
         "wd:id":"Q1998750"
@@ -85,7 +93,7 @@
         }
     ],
     "wof:id":421186983,
-    "wof:lastmodified":1690915073,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tabay",
     "wof:parent_id":421184351,
     "wof:placetype":"locality",

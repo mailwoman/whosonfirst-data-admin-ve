@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.13335,10.24413,-67.09335,10.28413",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8346789266195: \"871f043c-87d0-4d57-838e-762eafb3e5fd\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3803792
+        "gn:id":3803792,
+        "ovtr:id":"871f043c-87d0-4d57-838e-762eafb3e5fd"
     },
     "wof:country":"VE",
     "wof:geomhash":"4fad8f4bccebc9de9b5b4e8297c57c56",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1277048145,
-    "wof:lastmodified":1566645185,
+    "wof:lastmodified":1796066469,
     "wof:name":"Jabillar",
     "wof:parent_id":421202375,
     "wof:placetype":"locality",

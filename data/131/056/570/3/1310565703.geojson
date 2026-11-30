@@ -26,6 +26,12 @@
     "lbl:bbox":"-72.42161,8.34553,-72.38161,8.38553",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8908359057091: \"d0a919af-a81f-4bc6-8c9b-611f7ca96447\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -43,7 +49,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3648194
+        "gn:id":3648194,
+        "ovtr:id":"d0a919af-a81f-4bc6-8c9b-611f7ca96447"
     },
     "wof:country":"VE",
     "wof:geomhash":"d9e4531e883ff4d401804e03d01d11ed",
@@ -57,7 +64,7 @@
         }
     ],
     "wof:id":1310565703,
-    "wof:lastmodified":1566646001,
+    "wof:lastmodified":1796066469,
     "wof:name":"Boca del Grita",
     "wof:parent_id":1108694197,
     "wof:placetype":"locality",

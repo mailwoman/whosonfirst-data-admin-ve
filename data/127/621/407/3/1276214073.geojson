@@ -26,6 +26,12 @@
     "lbl:bbox":"-69.4805,10.8032,-69.4405,10.8432",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8185543302673: \"8764785f-a99c-4c55-8cac-29b8ebef0868\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3755340
+        "gn:id":3755340,
+        "ovtr:id":"8764785f-a99c-4c55-8cac-29b8ebef0868"
     },
     "wof:country":"VE",
     "wof:geomhash":"841b31ebc7213478e4b377dca1b66099",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276214073,
-    "wof:lastmodified":1566645050,
+    "wof:lastmodified":1796066469,
     "wof:name":"Las Tiburcias",
     "wof:parent_id":1108694189,
     "wof:placetype":"locality",

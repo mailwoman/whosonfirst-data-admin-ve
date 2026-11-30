@@ -26,6 +26,12 @@
     "lbl:bbox":"-64.26056,7.56833,-64.22056,7.60833",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8067544380415: \"e031162b-8312-448e-a99a-97e624c7cd57\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3808344
+        "gn:id":3808344,
+        "ovtr:id":"e031162b-8312-448e-a99a-97e624c7cd57"
     },
     "wof:country":"VE",
     "wof:geomhash":"bf06afb5d86fa885cee0c9b34ca24eea",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226434337,
-    "wof:lastmodified":1566646873,
+    "wof:lastmodified":1796066469,
     "wof:name":"Loma del Viento",
     "wof:parent_id":421175383,
     "wof:placetype":"locality",

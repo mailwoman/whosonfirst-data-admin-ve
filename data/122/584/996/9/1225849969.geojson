@@ -27,6 +27,12 @@
     "lbl:bbox":"-67.37,10.24667,-67.33,10.28667",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8206588002274: \"9ac8b188-1900-4846-84ae-314a08cc4dc7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -44,7 +50,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3637781
+        "gn:id":3637781,
+        "ovtr:id":"9ac8b188-1900-4846-84ae-314a08cc4dc7"
     },
     "wof:country":"VE",
     "wof:geomhash":"ab8d5e1a55e6f9f80eee4ae3676a9d6c",
@@ -58,7 +65,7 @@
         }
     ],
     "wof:id":1225849969,
-    "wof:lastmodified":1566647151,
+    "wof:lastmodified":1796066469,
     "wof:name":"La Gavilana",
     "wof:parent_id":421184557,
     "wof:placetype":"locality",

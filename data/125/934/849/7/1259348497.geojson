@@ -26,6 +26,12 @@
     "lbl:bbox":"-69.23637,9.21657,-69.19637,9.25657",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8294452155617: \"83502c58-8b12-4733-b69a-8422f15fd0ba\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -41,7 +47,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3798703
+        "gn:id":3798703,
+        "ovtr:id":"83502c58-8b12-4733-b69a-8422f15fd0ba"
     },
     "wof:country":"VE",
     "wof:geomhash":"ca9d646a1f5905d687e8b286c2bd8ba4",
@@ -55,7 +62,7 @@
         }
     ],
     "wof:id":1259348497,
-    "wof:lastmodified":1566646787,
+    "wof:lastmodified":1796066469,
     "wof:name":"Las Trincheras",
     "wof:parent_id":1108694177,
     "wof:placetype":"locality",

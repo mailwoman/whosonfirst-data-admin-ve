@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.39875,8.79524,-67.35875,8.83524",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8329368889624: \"db620b31-758a-470f-ba8d-0d19064bedc5\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3773696
+        "gn:id":3773696,
+        "ovtr:id":"db620b31-758a-470f-ba8d-0d19064bedc5"
     },
     "wof:country":"VE",
     "wof:geomhash":"3872255ad269584296d492ef13d98107",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1292980445,
-    "wof:lastmodified":1566644909,
+    "wof:lastmodified":1796066469,
     "wof:name":"Paso de Orituco",
     "wof:parent_id":1108694293,
     "wof:placetype":"locality",

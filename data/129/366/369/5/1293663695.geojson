@@ -26,6 +26,12 @@
     "lbl:bbox":"-63.15195,10.56762,-63.11195,10.60762",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8119649574895: \"d0cd0505-8292-4cd4-9867-a43ae3335e3b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3796844
+        "gn:id":3796844,
+        "ovtr:id":"d0cd0505-8292-4cd4-9867-a43ae3335e3b"
     },
     "wof:country":"VE",
     "wof:geomhash":"a0f0061bf79beb7b16da0dc0dab8d723",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293663695,
-    "wof:lastmodified":1566644861,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tunapuicito",
     "wof:parent_id":1108694111,
     "wof:placetype":"locality",

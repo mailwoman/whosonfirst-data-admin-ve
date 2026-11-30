@@ -26,6 +26,12 @@
     "lbl:bbox":"-71.71769,8.3173,-71.67769,8.3573",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8504812618938: \"773684cb-27bd-409a-9cbb-32da74c32fec\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3644849
+        "gn:id":3644849,
+        "ovtr:id":"773684cb-27bd-409a-9cbb-32da74c32fec"
     },
     "wof:country":"VE",
     "wof:geomhash":"7d4683a831e1bdd6dadbb3baba704add",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1209986891,
-    "wof:lastmodified":1566645325,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cucuchica",
     "wof:parent_id":421171997,
     "wof:placetype":"locality",

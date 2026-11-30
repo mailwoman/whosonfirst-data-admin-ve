@@ -27,6 +27,12 @@
     "lbl:bbox":"-67.02472,3.9225,-66.98472,3.9625",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8672310023455: \"d470e82f-cb03-4b81-b43d-a0c4e966d609\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,7 +45,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3763843
+        "gn:id":3763843,
+        "ovtr:id":"d470e82f-cb03-4b81-b43d-a0c4e966d609"
     },
     "wof:country":"VE",
     "wof:geomhash":"3d0f9641590fd13d421fda5afb80eaba",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1343362417,
-    "wof:lastmodified":1566644379,
+    "wof:lastmodified":1796066469,
     "wof:name":"Macuruco",
     "wof:parent_id":1108694487,
     "wof:placetype":"locality",

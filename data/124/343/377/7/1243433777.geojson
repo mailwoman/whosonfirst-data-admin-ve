@@ -26,6 +26,12 @@
     "lbl:bbox":"-67.67694,9.73699,-67.63694,9.77699",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8345545363707: \"3ec23968-cbc2-4178-8ae5-f0e8c0bcd86b\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3772144
+        "gn:id":3772144,
+        "ovtr:id":"3ec23968-cbc2-4178-8ae5-f0e8c0bcd86b"
     },
     "wof:country":"VE",
     "wof:geomhash":"3cf3dc762bdb0bfb2fe5e2f1058b4cb3",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243433777,
-    "wof:lastmodified":1566646625,
+    "wof:lastmodified":1796066469,
     "wof:name":"Las Camasas",
     "wof:parent_id":1108694319,
     "wof:placetype":"locality",

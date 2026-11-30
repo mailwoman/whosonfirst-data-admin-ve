@@ -26,6 +26,12 @@
     "lbl:bbox":"-60.83229,8.75721,-60.79229,8.79721",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8117905592432: \"b64c4c22-e1f4-4478-98eb-7986f61a4f34\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":3763166
+        "gn:id":3763166,
+        "ovtr:id":"b64c4c22-e1f4-4478-98eb-7986f61a4f34"
     },
     "wof:country":"VE",
     "wof:geomhash":"5e0b300d6bcd8e88e6b61cecff207004",
@@ -48,7 +55,7 @@
         }
     ],
     "wof:id":1292895121,
-    "wof:lastmodified":1566644789,
+    "wof:lastmodified":1796066469,
     "wof:name":"Juaneyda",
     "wof:parent_id":-1,
     "wof:placetype":"locality",

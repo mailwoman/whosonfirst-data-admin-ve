@@ -13,6 +13,13 @@
     "lbl:bbox":"-65.057277,10.032969,-65.017277,10.072969",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3629653: \"Puerto P\u00edritu\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3629653"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -84,6 +91,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":3629653,
         "gp:id":468489,
         "qs_pg:id":1077549,
         "wd:id":"Q3132040"
@@ -101,7 +109,7 @@
         }
     ],
     "wof:id":421186963,
-    "wof:lastmodified":1690915071,
+    "wof:lastmodified":1796066469,
     "wof:name":"Puerto P\u00edritu",
     "wof:parent_id":421181779,
     "wof:placetype":"locality",

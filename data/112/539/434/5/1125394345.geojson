@@ -16,6 +16,13 @@
     "lbl:longitude":-66.105827,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 3639526: \"Higuerote\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/3639526"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -75,6 +82,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":3639526,
         "gp:id":26805198,
         "qs_pg:id":224837
     },
@@ -91,7 +99,7 @@
         }
     ],
     "wof:id":1125394345,
-    "wof:lastmodified":1566646319,
+    "wof:lastmodified":1796066469,
     "wof:name":"Higuerote",
     "wof:parent_id":421171643,
     "wof:placetype":"localadmin",
